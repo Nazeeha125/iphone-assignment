@@ -1,0 +1,117 @@
+{
+  "export_info": {
+    "export_date": "2025-01-15 10:30:00",
+    "total_products": 6,
+    "store_name": "iPhone Store"
+  },
+  "products": [
+    {
+      "id": 1,
+      "name": "iPhone 15 Pro",
+      "description": "The most advanced iPhone with titanium design and A17 Pro chip",
+      "price": 57490.00,
+      "image_url": "iphone/images/iphone15pro.jpg",
+      "category": "flagship",
+      "stock": 50,
+      "specifications": {
+        "display": "6.1-inch Super Retina XDR",
+        "chip": "A17 Pro chip",
+        "storage": "128GB/256GB/512GB/1TB",
+        "camera": "48MP Main camera with 4K video",
+        "battery": "Up to 23 hours video playback",
+        "colors": ["Titanium Natural", "Titanium Blue", "Titanium White", "Titanium Black"]
+      },
+      "features": ["Titanium design", "A17 Pro chip", "Action button", "USB-C", "5G"]
+    },
+    {
+      "id": 2,
+      "name": "iPhone 15 Pro Max",
+      "description": "Largest iPhone with longest optical zoom and best battery life",
+      "price": 72490.00,
+      "image_url": "iphone/images/iphone15promax.jpg",
+      "category": "flagship",
+      "stock": 30,
+      "specifications": {
+        "display": "6.7-inch Super Retina XDR",
+        "chip": "A17 Pro chip",
+        "storage": "256GB/512GB/1TB",
+        "camera": "48MP Main with 5x optical zoom",
+        "battery": "Up to 29 hours video playback",
+        "colors": ["Titanium Natural", "Titanium Blue", "Titanium White", "Titanium Black"]
+      },
+      "features": ["Titanium design", "A17 Pro chip", "5x optical zoom", "USB-C", "5G"]
+    },
+    {
+      "id": 3,
+      "name": "iPhone 15",
+      "description": "Advanced dual-camera system and powerful A16 Bionic chip",
+      "price": 45490.00,
+      "image_url": "iphone/images/iphone15.jpg",
+      "category": "standard",
+      "stock": 75,
+      "specifications": {
+        "display": "6.1-inch Super Retina XDR",
+        "chip": "A16 Bionic chip",
+        "storage": "128GB/256GB/512GB",
+        "camera": "48MP Main camera with 4K video",
+        "battery": "Up to 20 hours video playback",
+        "colors": ["Pink", "Yellow", "Green", "Blue", "Black"]
+      },
+      "features": ["Color-infused glass", "A16 Bionic chip", "Dynamic Island", "USB-C", "5G"]
+    },
+    {
+      "id": 4,
+      "name": "iPhone 14",
+      "description": "Beautiful design with advanced dual-camera system",
+      "price": 34000.00,
+      "image_url": "iphone/images/iphone14.jpg",
+      "category": "standard",
+      "stock": 60,
+      "specifications": {
+        "display": "6.1-inch Super Retina XDR",
+        "chip": "A15 Bionic chip",
+        "storage": "128GB/256GB/512GB",
+        "camera": "12MP Dual-camera system",
+        "battery": "Up to 20 hours video playback",
+        "colors": ["Midnight", "Starlight", "Blue", "Purple", "Red"]
+      },
+      "features": ["Aerospace-grade aluminum", "A15 Bionic chip", "Emergency SOS", "5G"]
+    },
+    {
+      "id": 5,
+      "name": "iPhone 13",
+      "description": "Superfast 5G and longer battery life",
+      "price": 25000.00,
+      "image_url": "iphone/images/iphone13.jpg",
+      "category": "budget",
+      "stock": 40,
+      "specifications": {
+        "display": "6.1-inch Super Retina XDR",
+        "chip": "A15 Bionic chip",
+        "storage": "128GB/256GB/512GB",
+        "camera": "12MP Dual-camera system",
+        "battery": "Up to 19 hours video playback",
+        "colors": ["Pink", "Blue", "Midnight", "Starlight", "Green", "Red"]
+      },
+      "features": ["Ceramic Shield", "A15 Bionic chip", "Cinematic mode", "5G"]
+    },
+    {
+      "id": 6,
+      "name": "iPhone SE",
+      "description": "Powerful chip in our most affordable iPhone",
+      "price": 18790.00,
+      "image_url": "iphone/images/iphonese.jpg",
+      "category": "budget",
+      "stock": 25,
+      "specifications": {
+        "display": "4.7-inch Retina HD",
+        "chip": "A15 Bionic chip",
+        "storage": "64GB/128GB/256GB",
+        "camera": "12MP Single camera",
+        "battery": "Up to 15 hours video playback",
+        "colors": ["Midnight", "Starlight", "Red"]
+      },
+      "features": ["Classic design", "A15 Bionic chip", "Touch ID", "5G", "Affordable"]
+    }
+  ]
+}

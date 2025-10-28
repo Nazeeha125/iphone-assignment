@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<products>
+    <product id="1" category="flagship">
+        <name>iPhone 15 Pro</name>
+        <description>The most advanced iPhone with titanium design and A17 Pro chip</description>
+        <price>57490.00</price>
+        <image_url>https://via.placeholder.com/300x300/0071e3/ffffff?text=iPhone+15+Pro</image_url>
+        <stock>50</stock>
+        <specifications>
+            <display>6.1-inch Super Retina XDR</display>
+            <chip>A17 Pro chip</chip>
+            <storage>128GB/256GB/512GB/1TB</storage>
+            <camera>48MP Main camera with 4K video</camera>
+        </specifications>
+    </product>
+    <product id="2" category="flagship">
+        <name>iPhone 15 Pro Max</name>
+        <description>Largest iPhone with longest optical zoom and best battery life</description>
+        <price>72490.00</price>
+        <image_url>https://via.placeholder.com/300x300/0071e3/ffffff?text=iPhone+15+Pro+Max</image_url>
+        <stock>30</stock>
+        <specifications>
+            <display>6.7-inch Super Retina XDR</display>
+            <chip>A17 Pro chip</chip>
+            <storage>256GB/512GB/1TB</storage>
+            <camera>48MP Main with 5x optical zoom</camera>
+        </specifications>
+    </product>
+    <product id="3" category="standard">
+        <name>iPhone 15</name>
+        <description>Advanced dual-camera system and powerful A16 Bionic chip</description>
+        <price>45990.00</price>
+        <image_url>https://via.placeholder.com/300x300/0071e3/ffffff?text=iPhone+15</image_url>
+        <stock>75</stock>
+        <specifications>
+            <display>6.1-inch Super Retina XDR</display>
+            <chip>A16 Bionic chip</chip>
+            <storage>128GB/256GB/512GB</storage>
+            <camera>48MP Main camera with 4K video</camera>
+        </specifications>
+    </product>
+    <product id="4" category="standard">
+        <name>iPhone 14</name>
+        <description>Beautiful design with advanced dual-camera system</description>
+        <price>34000.00</price>
+        <image_url>https://via.placeholder.com/300x300/0071e3/ffffff?text=iPhone+14</image_url>
+        <stock>60</stock>
+        <specifications>
+            <display>6.1-inch Super Retina XDR</display>
+            <chip>A15 Bionic chip</chip>
+            <storage>128GB/256GB/512GB</storage>
+            <camera>12MP Dual-camera system</camera>
+        </specifications>
+    </product>
+    <product id="5" category="budget">
+        <name>iPhone 13</name>
+        <description>Superfast 5G and longer battery life</description>
+        <price>25000.00</price>
+        <image_url>https://via.placeholder.com/300x300/0071e3/ffffff?text=iPhone+13</image_url>
+        <stock>40</stock>
+        <specifications>
+            <display>6.1-inch Super Retina XDR</display>
+            <chip>A15 Bionic chip</chip>
+            <storage>128GB/256GB/512GB</storage>
+            <camera>12MP Dual-camera system</camera>
+        </specifications>
+    </product>
+    <product id="6" category="budget">
+        <name>iPhone SE</name>
+        <description>Powerful chip in our most affordable iPhone</description>
+        <price>18790.00</price>
+        <image_url>https://via.placeholder.com/300x300/0071e3/ffffff?text=iPhone+SE</image_url>
+        <stock>25</stock>
+        <specifications>
+            <display>4.7-inch Retina HD</display>
+            <chip>A15 Bionic chip</chip>
+            <storage>64GB/128GB/256GB</storage>
+            <camera>12MP Single camera</camera>
+        </specifications>
+    </product>
+</products>
